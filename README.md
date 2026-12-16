@@ -46,10 +46,10 @@ Statistical Inference & FDR Correction (Mann-Whitney, Kruskal-Wallis, Bootstrap 
 ---
 
 ## Key Results
-- **Volatility Regimes (Exp 2):** High-VIX regimes (`vix_close` $> \text{median}_{60}$) exhibit significantly wider `hl_range_pct` (Cohen's $d = 0.5027$, $p_{\text{BH}} = 4.71 \times 10^{-31}$) and `abdi_ranaldo_spread` ($d = 0.3469$, $p_{\text{BH}} = 1.56 \times 10^{-5}$). Conversely, `corwin_schultz_spread` frequently clips to zero at the index level and shows no significant median difference ($p_{\text{BH}} = 0.5200$).
-- **Market Trends (Exp 3):** `Downtrend` regimes exhibit the highest realized volatility ($p_{\text{BH}} = 5.94 \times 10^{-26}$), widest `hl_range_pct` ($p_{\text{BH}} = 9.14 \times 10^{-23}$), and highest `amihud_illiquidity` ($p_{\text{BH}} = 2.16 \times 10^{-9}$).
-- **Calendar Effects (Exp 5):** `rvol_20d` is significantly higher on month-end days ($1.1312$ vs. $0.9523$, $p_{\text{BH}} = 8.36 \times 10^{-9}$) and Thu/Fri ($p_{\text{BH}} = 2.62 \times 10^{-8}$), whereas monthly F&O expiry weeks show no significant effect ($p_{\text{BH}} = 0.8533$).
-- **Robustness & FDR:** All 15 significant tests remain significant after Benjamini-Hochberg FDR correction; excluding 2020 yields $d = 0.6427$ ($p = 5.50 \times 10^{-35}$).
+- **Volatility Regimes (Exp 2):** High-VIX regimes (`vix_close` $$> \text{median}_{60}$$) exhibit significantly wider `hl_range_pct` (Cohen's $$d = 0.5027$$, $$p_{\text{BH}} = 4.71 \times 10^{-31}$$) and `abdi_ranaldo_spread` ($$d = 0.3469$$, $$p_{\text{BH}} = 1.56 \times 10^{-5}$$). Conversely, `corwin_schultz_spread` frequently clips to zero at the index level and shows no significant median difference ($p_{\text{BH}} = 0.5200$).
+- **Market Trends (Exp 3):** `Downtrend` regimes exhibit the highest realized volatility ($$p_{\text{BH}} = 5.94 \times 10^{-26}$$), widest `hl_range_pct` ($$p_{\text{BH}} = 9.14 \times 10^{-23}$$), and highest `amihud_illiquidity` ($$p_{\text{BH}} = 2.16 \times 10^{-9}$$).
+- **Calendar Effects (Exp 5):** `rvol_20d` is significantly higher on month-end days ($$1.1312$$ vs. $$0.9523$$, $$p_{\text{BH}} = 8.36 \times 10^{-9}$$) and Thu/Fri ($$p_{\text{BH}} = 2.62 \times 10^{-8}$$), whereas monthly F&O expiry weeks show no significant effect ($$p_{\text{BH}} = 0.8533$$).
+- **Robustness & FDR:** All 15 significant tests remain significant after Benjamini-Hochberg FDR correction; excluding 2020 yields $$d = 0.6427$$ ($$p = 5.50 \times 10^{-35}$$).
 
 ---
 
